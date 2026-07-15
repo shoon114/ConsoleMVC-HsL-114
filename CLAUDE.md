@@ -13,3 +13,6 @@ skeleton 프로젝트다. Visual Studio 프로젝트(`ConsoleMVC.vcxproj`, C++20
 ## 핵심 요구사항
 MVC 패턴에 대한 핵심 기능 요구사항은 [docs/requirement/top_requirement.md](docs/requirement/top_requirement.md)를
 참조한다.
+
+## Commit Message 규칙
+Commit 메시지 작성 규칙은 [docs/rules/commit_msg.md](docs/rules/commit_msg.md)를 참조한다.
