@@ -13,5 +13,42 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
+    <Filter Include="Model">
+      <UniqueIdentifier>{9A1E1F2B-1111-4a1a-8b1a-000000000001}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="View">
+      <UniqueIdentifier>{9A1E1F2B-2222-4a1a-8b1a-000000000002}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Controller">
+      <UniqueIdentifier>{9A1E1F2B-3333-4a1a-8b1a-000000000003}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="ConsoleMVC.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="Model\ItemModel.cpp">
+      <Filter>Model</Filter>
+    </ClCompile>
+    <ClCompile Include="View\ItemView.cpp">
+      <Filter>View</Filter>
+    </ClCompile>
+    <ClCompile Include="Controller\ItemController.cpp">
+      <Filter>Controller</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Model\Item.h">
+      <Filter>Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Model\ItemModel.h">
+      <Filter>Model</Filter>
+    </ClInclude>
+    <ClInclude Include="View\ItemView.h">
+      <Filter>View</Filter>
+    </ClInclude>
+    <ClInclude Include="Controller\ItemController.h">
+      <Filter>Controller</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
