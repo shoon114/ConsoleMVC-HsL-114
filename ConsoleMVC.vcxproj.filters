@@ -24,12 +24,18 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="Model\ItemModel.cpp">
+      <Filter>Model</Filter>
+    </ClCompile>
     <ClCompile Include="View\ItemView.cpp">
       <Filter>View</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Model\Item.h">
+      <Filter>Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Model\ItemModel.h">
       <Filter>Model</Filter>
     </ClInclude>
     <ClInclude Include="View\ItemView.h">

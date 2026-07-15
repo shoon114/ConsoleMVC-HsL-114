@@ -144,10 +144,12 @@
   </ItemDefinitionGroup>
 
   <ItemGroup>
+    <ClCompile Include="Model\ItemModel.cpp" />
     <ClCompile Include="View\ItemView.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Model\Item.h" />
+    <ClInclude Include="Model\ItemModel.h" />
     <ClInclude Include="View\ItemView.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
