@@ -16,3 +16,7 @@ MVC 패턴에 대한 핵심 기능 요구사항은 [docs/requirement/top_require
 
 ## Commit Message 규칙
 Commit 메시지 작성 규칙은 [docs/rules/commit_msg.md](docs/rules/commit_msg.md)를 참조한다.
+
+## 구현 계획
+세부 구현은 [docs/design](docs/design) 디렉토리의 phase별 계획 문서를 참조해서
+진행한다.
